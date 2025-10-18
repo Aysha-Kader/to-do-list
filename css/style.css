@@ -1,0 +1,16 @@
+body{
+   background-color: black;
+   font-family: sans-serif;
+   display:flex;
+   justify-content: center;
+}
+#main{
+   width:500px;
+   height:100%;
+}
+input{
+   outline:none;
+   background:transparent;
+   border:none;
+  
+}
